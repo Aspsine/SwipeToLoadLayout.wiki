@@ -59,6 +59,7 @@ dependencies {
 }
 ```
 Step 3. Rebuild project.   
-This may take a minute(if you are in mainland of China, please use vpn).
+This may take a minute. Be patient and wait build finish.
+If you are in mainland of China, please use vpn.
 
 We done here!
