@@ -1,8 +1,8 @@
 Attribute | Configuration | Doc 
 :---- | :---- | :---- 
-app:refresh_enabled="true\|false" | setRefreshEnabled(true\|false) | 3
-app:load_more_enabled="true\|false" | setLoadMoreEnabled(true\|false) | 3
-app:swipe_style="classic\|above\|blew\|scale" | setSwipeStyle(STYLE.CLASSIC\|STYLE.ABOVE\|STYLE.BLEW\|STYLE.SCALE) | 3
+`app:refresh_enabled="true|false"` | `setRefreshEnabled(true|false)` | 3
+`app:load_more_enabled="true|false"` | `setLoadMoreEnabled(true|false)` | 3
+`app:swipe_style="classic|above|blew|scale"` | `setSwipeStyle(STYLE.CLASSIC|STYLE.ABOVE|STYLE.BLEW|STYLE.SCALE)` | 3
 app:refresh_trigger_offset | 2 | 3
 app:load_more_trigger_offset | 2 | 3
 app:refresh_final_drag_offset | 2 | 3
