@@ -1,4 +1,4 @@
-Assume you have added lib dependency. If you have no idea how to add lib dependency, check here.
+Assume you have added lib dependency. If you have no idea how to add lib dependency, check [here](https://github.com/Aspsine/SwipeToLoadLayout/wiki/Dependency).
 
 Step 1. Create an Simple RefreshHeaderView
 ```java
