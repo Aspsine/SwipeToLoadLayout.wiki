@@ -1,7 +1,7 @@
 Assume you have added lib dependency. If you have no idea how to add lib dependency, check here.
 
 Step 1. Create an Simple RefreshHeaderView
-```
+```java
 public class RefreshHeaderView extends TextView implements SwipeRefreshTrigger, SwipeTrigger {
 
     public RefreshHeaderView(Context context) {
@@ -48,7 +48,7 @@ public class RefreshHeaderView extends TextView implements SwipeRefreshTrigger, 
 ```
 
 Step 2. Create an Simple LoadMoreFooterView
-```
+```java
 public class LoadMoreFooterView extends TextView implements SwipeTrigger, SwipeLoadMoreTrigger {
     public LoadMoreFooterView(Context context) {
         super(context);
@@ -123,20 +123,7 @@ Step 3. Edit activity layout xml
 </com.aspsine.swipetoloadlayout.SwipeToLoadLayout>
 ```
 Step 4. Write java code
-```
-package com.aspsine.swipetoloadlayoutdemo;
-
-import android.os.Bundle;
-import android.support.v4.widget.SwipeRefreshLayout;
-import android.support.v7.app.AppCompatActivity;
-import android.widget.ArrayAdapter;
-import android.widget.ListView;
-import android.widget.SimpleAdapter;
-
-import com.aspsine.swipetoloadlayout.OnLoadMoreListener;
-import com.aspsine.swipetoloadlayout.OnRefreshListener;
-import com.aspsine.swipetoloadlayout.SwipeToLoadLayout;
-
+```java
 public class MainActivity extends AppCompatActivity implements OnRefreshListener, OnLoadMoreListener {
 
     SwipeToLoadLayout swipeToLoadLayout;
