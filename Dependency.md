@@ -1,17 +1,17 @@
 Step 1. Add the JitPack repository in your build.gradle at the end of repositories:
-```
+```groovy
 repositories {
     maven { url "https://jitpack.io" }
 }
 ```
 Step 2. Add the dependency in the form
-```
+```groovy
 dependencies {
     compile 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
 }
 ```
 Assume you created an new Android studio project. Now your project's build.gradle should like this:
-```
+```groovy
 buildscript {
     repositories {
         jcenter()
@@ -29,7 +29,7 @@ allprojects {
 }
 ```
 And your module build.gradle shoud like this:
-```
+```groovy
 apply plugin: 'com.android.application'
 
 android {
