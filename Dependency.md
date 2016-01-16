@@ -34,14 +34,14 @@ apply plugin: 'com.android.application'
 
 android {
     compileSdkVersion 23
-    buildToolsVersion "23.0.1"
+    buildToolsVersion "23.0.2"
 
     defaultConfig {
-        applicationId "com.aspsine.swipetoloadlayout"  //here is your application id, not mine
-        minSdkVersion 10
+        applicationId "com.aspsine.swipetoloadlayoutdemo"
+        minSdkVersion 11
         targetSdkVersion 23
         versionCode 1
-        versionName "1.0.0"
+        versionName "1.0"
     }
     buildTypes {
         release {
@@ -52,7 +52,10 @@ android {
 }
 
 dependencies {
-    classpath 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
+    compile fileTree(dir: 'libs', include: ['*.jar'])
+    testCompile 'junit:junit:4.12'
+    compile 'com.android.support:appcompat-v7:23.1.1'
+    compile 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
 }
 ```
 Step 3. Rebuild project.
