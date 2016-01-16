@@ -52,7 +52,7 @@ android {
 }
 
 dependencies {
-    classpath 'com.android.tools.build:gradle:1.5.0'
+    classpath 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
 }
 ```
 Step 3. Rebuild project.
