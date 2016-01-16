@@ -94,7 +94,7 @@ public class LoadMoreFooterView extends TextView implements SwipeTrigger, SwipeL
 }
 ```
 Step 3. Edit activity layout xml
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <com.aspsine.swipetoloadlayout.SwipeToLoadLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
