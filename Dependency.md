@@ -58,7 +58,7 @@ dependencies {
     compile 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
 }
 ```
-Step 3. Rebuild project.
+Step 3. Rebuild project.   
 This may take a minute(if you are in mainland of China, please use vpn).
 
 We done here!
