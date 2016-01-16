@@ -23,9 +23,13 @@ public class RefreshHeaderView extends TextView implements SwipeRefreshTrigger, 
     }
 
     @Override
-    public void onSwipe(int i, boolean b) {
-        if (!b) {
-            setText("SWIPE TO REFRESH");
+    public void onSwipe(int yScrolled, boolean isComplete) {
+        if (!isComplete) {
+            if (yScrolled >= getHeight()) {
+                setText("RELEASE TO REFRESH");
+            } else {
+                setText("SWIPE TO REFRESH");
+            }
         } else {
             setText("REFRESH RETURNING");
         }
@@ -69,9 +73,13 @@ public class LoadMoreFooterView extends TextView implements SwipeTrigger, SwipeL
     }
 
     @Override
-    public void onSwipe(int i, boolean b) {
-        if (!b) {
-            setText("SWIPE TO LOAD MORE");
+    public void onSwipe(int yScrolled, boolean isComplete) {
+        if (!isComplete) {
+            if (yScrolled <= -getHeight()) {
+                setText("RELEASE TO LOAD MORE");
+            } else {
+                setText("SWIPE TO LOAD MORE");
+            }
         } else {
             setText("LOAD MORE RETURNING");
         }
@@ -157,7 +165,7 @@ public class MainActivity extends AppCompatActivity implements OnRefreshListener
             @Override
             public void run() {
                 swipeToLoadLayout.setRefreshing(false);
-                mAdapter.add("refresh:" + System.currentTimeMillis());
+                mAdapter.add("REFRESH:\n" + new Date());
             }
         }, 2000);
     }
@@ -168,7 +176,7 @@ public class MainActivity extends AppCompatActivity implements OnRefreshListener
             @Override
             public void run() {
                 swipeToLoadLayout.setLoadingMore(false);
-                mAdapter.add("load more:" + System.currentTimeMillis());
+                mAdapter.add("LOAD MORE:\n" + new Date());
             }
         }, 2000);
     }
@@ -185,5 +193,4 @@ public class MainActivity extends AppCompatActivity implements OnRefreshListener
 ```
 
 All done. Very simple, isn't it?
-
 
