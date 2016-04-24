@@ -23,7 +23,7 @@ public class RefreshHeaderView extends TextView implements SwipeRefreshTrigger, 
     }
 
     @Override
-    public void onSwipe(int yScrolled, boolean isComplete) {
+    public void onMove(int yScrolled, boolean isComplete, boolean automatic) {
         if (!isComplete) {
             if (yScrolled >= getHeight()) {
                 setText("RELEASE TO REFRESH");
@@ -40,7 +40,7 @@ public class RefreshHeaderView extends TextView implements SwipeRefreshTrigger, 
     }
 
     @Override
-    public void complete() {
+    public void onComplete() {
         setText("COMPLETE");
     }
 
@@ -73,7 +73,7 @@ public class LoadMoreFooterView extends TextView implements SwipeTrigger, SwipeL
     }
 
     @Override
-    public void onSwipe(int yScrolled, boolean isComplete) {
+    public void onMove(int yScrolled, boolean isComplete, boolean automatic) {
         if (!isComplete) {
             if (yScrolled <= -getHeight()) {
                 setText("RELEASE TO LOAD MORE");
@@ -91,7 +91,7 @@ public class LoadMoreFooterView extends TextView implements SwipeTrigger, SwipeL
     }
 
     @Override
-    public void complete() {
+    public void onComplete() {
         setText("COMPLETE");
     }
 
