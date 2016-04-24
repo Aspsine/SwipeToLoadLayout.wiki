@@ -7,7 +7,7 @@ repositories {
 Step 2. Add the dependency in the form
 ```groovy
 dependencies {
-    compile 'com.github.Aspsine:SwipeToLoadLayout:v1.0.2'
+    compile 'com.github.Aspsine:SwipeToLoadLayout:v1.0.3'
 }
 ```
 Assume you created an new Android studio project. Now your project's build.gradle should like this:
