@@ -138,7 +138,6 @@ Note:
 - load more footer view
   `android:id="@id/swipe_load_more_footer"`
 
-
 Step 4. Write java code
 ```java
 public class MainActivity extends AppCompatActivity implements OnRefreshListener, OnLoadMoreListener {
