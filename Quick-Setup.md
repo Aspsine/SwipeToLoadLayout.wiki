@@ -130,6 +130,15 @@ Step 3. Edit activity layout xml
 
 </com.aspsine.swipetoloadlayout.SwipeToLoadLayout>
 ```
+Note:
+- refresh header view
+  `android:id="@id/swipe_refresh_header"`
+- target view
+  `android:id="@id/swipe_target"`
+- load more footer view
+  `android:id="@id/swipe_load_more_footer"`
+
+
 Step 4. Write java code
 ```java
 public class MainActivity extends AppCompatActivity implements OnRefreshListener, OnLoadMoreListener {
